@@ -321,6 +321,10 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 <img width="420" height="761" alt="image" src="https://github.com/user-attachments/assets/f35ab9e9-a64b-4b4c-8e65-0c4fb73ba9a4" />
 
+
+
+
+
 ## Result
 
 The digital sensor was successfully interfaced with the STM32 microcontroller. The LED connected to `PA5` turned ON when the sensor input at `PA0` was HIGH and turned OFF when the sensor input was LOW.
